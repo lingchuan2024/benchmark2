@@ -1,0 +1,4 @@
+      layer   n  Acc(Group A)  Acc(Group B)  Acc(Group C)     GACC      LCG     FPDR  TheoremRecognitionAcc  TheoremSelectionAcc  TheoremOrderingAcc
+    Overall 224      0.549107      0.553571      0.571429 0.245536 0.308036 0.556452               0.611111                  0.5                0.15
+Single-step 144      0.576389      0.597222      0.590278 0.347222 0.250000 0.395349               0.611111                  NaN                 NaN
+ Multi-step  80      0.500000      0.475000      0.537500 0.062500 0.412500 0.921053                    NaN                  0.5                0.15

@@ -1,0 +1,52 @@
+{
+  "overall": {
+    "n": 224,
+    "acc_group_a": 0.5044642857142857,
+    "acc_group_b": 0.5580357142857143,
+    "acc_group_c": 0.5580357142857143,
+    "gacc": 0.24107142857142858,
+    "lcg": 0.3169642857142857,
+    "fpdr": 0.568,
+    "theorem_recognition_acc": 0.5347222222222222,
+    "theorem_selection_acc": 0.575,
+    "theorem_ordering_acc_hard": 0.375,
+    "theorem_ordering_acc_final": 0.375,
+    "multi_fail_distribution": {
+      "answer_incorrect": 34,
+      "selection_only": 7,
+      "ordering_only": 14,
+      "selection_and_ordering": 12
+    },
+    "ordering_judge_used": 0
+  },
+  "single_step": {
+    "n": 144,
+    "acc_group_a": 0.4930555555555556,
+    "acc_group_b": 0.5486111111111112,
+    "acc_group_c": 0.5486111111111112,
+    "gacc": 0.2847222222222222,
+    "lcg": 0.26388888888888895,
+    "fpdr": 0.4810126582278481,
+    "theorem_recognition_acc": 0.5347222222222222
+  },
+  "multi_step": {
+    "n": 80,
+    "acc_group_a": 0.525,
+    "acc_group_b": 0.575,
+    "acc_group_c": 0.575,
+    "gacc": 0.1625,
+    "lcg": 0.4125,
+    "fpdr": 0.717391304347826,
+    "theorem_selection_acc": 0.575,
+    "theorem_ordering_acc_hard": 0.375,
+    "theorem_ordering_acc_final": 0.375,
+    "multi_fail_distribution": {
+      "answer_incorrect": 34,
+      "selection_only": 7,
+      "ordering_only": 14,
+      "selection_and_ordering": 12
+    },
+    "ordering_judge_used": 0
+  },
+  "model": "deepseek-ai/deepseek-vl2"
+}

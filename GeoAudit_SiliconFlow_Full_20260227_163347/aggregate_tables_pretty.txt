@@ -1,0 +1,13 @@
+      layer   n  Acc(Group A)  Acc(Group B)  Acc(Group C)     GACC      LCG     FPDR  TheoremRecognitionAcc  TheoremSelectionAcc  TheoremOrderingAcc                        model
+    Overall 224      0.638393      0.767857      0.754464 0.312500 0.455357 0.593023               0.590278               0.4875              0.1375 Qwen/Qwen2.5-VL-72B-Instruct
+Single-step 144      0.631944      0.763889      0.756944 0.458333 0.305556 0.400000               0.590278                  NaN                 NaN Qwen/Qwen2.5-VL-72B-Instruct
+ Multi-step  80      0.650000      0.775000      0.750000 0.050000 0.725000 0.935484                    NaN               0.4875              0.1375 Qwen/Qwen2.5-VL-72B-Instruct
+    Overall 224      0.575893      0.714286      0.709821 0.276786 0.437500 0.612500               0.486111               0.5125              0.4250 Qwen/Qwen2.5-VL-32B-Instruct
+Single-step 144      0.569444      0.715278      0.729167 0.354167 0.361111 0.514563               0.486111                  NaN                 NaN Qwen/Qwen2.5-VL-32B-Instruct
+ Multi-step  80      0.587500      0.712500      0.675000 0.137500 0.575000 0.789474                    NaN               0.5125              0.4250 Qwen/Qwen2.5-VL-32B-Instruct
+    Overall 224      0.549107      0.553571      0.571429 0.245536 0.308036 0.556452               0.611111               0.5000              0.1500   Qwen/Qwen2-VL-72B-Instruct
+Single-step 144      0.576389      0.597222      0.590278 0.347222 0.250000 0.395349               0.611111                  NaN                 NaN   Qwen/Qwen2-VL-72B-Instruct
+ Multi-step  80      0.500000      0.475000      0.537500 0.062500 0.412500 0.921053                    NaN               0.5000              0.1500   Qwen/Qwen2-VL-72B-Instruct
+    Overall 224      0.504464      0.558036      0.558036 0.241071 0.316964 0.568000               0.534722               0.5750              0.3750     deepseek-ai/deepseek-vl2
+Single-step 144      0.493056      0.548611      0.548611 0.284722 0.263889 0.481013               0.534722                  NaN                 NaN     deepseek-ai/deepseek-vl2
+ Multi-step  80      0.525000      0.575000      0.575000 0.162500 0.412500 0.717391                    NaN               0.5750              0.3750     deepseek-ai/deepseek-vl2

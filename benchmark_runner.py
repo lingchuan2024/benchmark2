@@ -42,17 +42,22 @@ def run_benchmark(
     # 3. Main Evaluation Loop
     results = []
     
-    # Updated prompt to explicitly request using the provided option identifiers
-    prompt_template = "请直接给出这道几何题的最终答案。如果题目提供了选项，请务必严格使用题目中出现的选项编号（例如 1、2、3 或 A、B、C）进行回答，不要自己转换成字母。不要输出推导过程。"
+    prompt_template_original = "请直接给出这道几何题的最终答案。如果题目提供了选项，请务必严格使用题目中出现的选项编号（例如 1、2、3 或 A、B、C）进行回答，不要自己转换成字母。不要输出推导过程。"
+    prompt_template_discriminative = "请只回答判别式任务的选项字母（A、B、C、D、E）之一，不要输出推导过程。"
     
     for item in tqdm(dataset, desc="Evaluating"):
         question_id = item["id"]
         image_path = item["image_path"]
         question = item["question"]
         ground_truth = item["answer"]
+        item_type = item.get("item_type", "original")
+        parent_id = item.get("parent_id", question_id)
         
         # Build prompt
-        full_prompt = f"{question}\n\n{prompt_template}"
+        if item_type == "discriminative":
+            full_prompt = f"{question}\n\n{prompt_template_discriminative}"
+        else:
+            full_prompt = f"{question}\n\n{prompt_template_original}"
         
         # Encode image (local file -> base64 data URI)
         image_url = encode_image(image_path)
@@ -69,6 +74,8 @@ def run_benchmark(
         # Store result
         res = {
             "id": question_id,
+            "parent_id": parent_id,
+            "item_type": item_type,
             "question": question,
             "ground_truth": ground_truth,
             "raw_response": raw_response,
@@ -81,7 +88,7 @@ def run_benchmark(
         results.append(res)
         
     # 4. Export results
-    fieldnames = ["id", "question", "ground_truth", "raw_response", "predicted_answer", "is_correct", "category", "task", "source"]
+    fieldnames = ["id", "parent_id", "item_type", "question", "ground_truth", "raw_response", "predicted_answer", "is_correct", "category", "task", "source"]
     with open(output_csv, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()

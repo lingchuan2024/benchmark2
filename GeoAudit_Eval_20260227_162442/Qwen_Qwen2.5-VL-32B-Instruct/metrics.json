@@ -1,0 +1,52 @@
+{
+  "overall": {
+    "n": 224,
+    "acc_group_a": 0.5803571428571429,
+    "acc_group_b": 0.6964285714285714,
+    "acc_group_c": 0.6785714285714286,
+    "gacc": 0.27232142857142855,
+    "lcg": 0.42410714285714285,
+    "fpdr": 0.6089743589743589,
+    "theorem_recognition_acc": 0.5069444444444444,
+    "theorem_selection_acc": 0.4875,
+    "theorem_ordering_acc_hard": 0.4375,
+    "theorem_ordering_acc_final": 0.4375,
+    "multi_fail_distribution": {
+      "answer_incorrect": 24,
+      "selection_only": 12,
+      "ordering_only": 12,
+      "selection_and_ordering": 18
+    },
+    "ordering_judge_used": 0
+  },
+  "single_step": {
+    "n": 144,
+    "acc_group_a": 0.5972222222222222,
+    "acc_group_b": 0.7013888888888888,
+    "acc_group_c": 0.6666666666666666,
+    "gacc": 0.3263888888888889,
+    "lcg": 0.37499999999999994,
+    "fpdr": 0.5346534653465347,
+    "theorem_recognition_acc": 0.5069444444444444
+  },
+  "multi_step": {
+    "n": 80,
+    "acc_group_a": 0.55,
+    "acc_group_b": 0.6875,
+    "acc_group_c": 0.7,
+    "gacc": 0.175,
+    "lcg": 0.5125,
+    "fpdr": 0.7454545454545455,
+    "theorem_selection_acc": 0.4875,
+    "theorem_ordering_acc_hard": 0.4375,
+    "theorem_ordering_acc_final": 0.4375,
+    "multi_fail_distribution": {
+      "answer_incorrect": 24,
+      "selection_only": 12,
+      "ordering_only": 12,
+      "selection_and_ordering": 18
+    },
+    "ordering_judge_used": 0
+  },
+  "model": "Qwen/Qwen2.5-VL-32B-Instruct"
+}

@@ -1,0 +1,4 @@
+layer,n,Acc(Group A),Acc(Group B),Acc(Group C),GACC,LCG,FPDR,TheoremRecognitionAcc
+Overall,1,1.0,1.0,1.0,1.0,0.0,0.0,1.0
+Single-step,1,1.0,1.0,1.0,1.0,0.0,0.0,1.0
+Multi-step,0,0.0,0.0,0.0,0.0,0.0,0.0,

@@ -1,0 +1,4 @@
+layer       n Acc(Group A) Acc(Group B) Acc(Group C) GACC LCG FPDR TheoremRecognitionAcc model                   
+Overall     1 1.0          1.0          1.0          1.0  0.0 0.0  1.0                   deepseek-ai/deepseek-vl2
+Single-step 1 1.0          1.0          1.0          1.0  0.0 0.0  1.0                   deepseek-ai/deepseek-vl2
+Multi-step  0 0.0          0.0          0.0          0.0  0.0 0.0                        deepseek-ai/deepseek-vl2

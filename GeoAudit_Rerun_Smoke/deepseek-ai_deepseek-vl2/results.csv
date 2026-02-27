@@ -1,0 +1,23 @@
+id,model,problem_type,category,task,source,original_question,original_ground_truth,original_raw_response,original_predicted_answer,original_is_correct,theorem_selection_question,theorem_selection_ground_truth,theorem_selection_raw_response,theorem_selection_predicted_answer,theorem_selection_is_correct,theorem_ordering_question,theorem_ordering_ground_truth,theorem_ordering_raw_response,theorem_ordering_predicted_answer,theorem_ordering_is_correct,ordering_judged
+234,deepseek-ai/deepseek-vl2,single-step,math-targeted-vqa,geometry problem solving,GEOS,"In the figure shown above, AC = 6. What is the length of segment AB?
+Choices:
+(1) 3
+(2) 5
+(3) 6
+(4) 7
+(5) It cannot be determined from the information given",6,(3),3,True,"In the figure shown above, AC = 6. What is the length of segment AB?
+Choices:
+(1) 3
+(2) 5
+(3) 6
+(4) 7
+(5) It cannot be determined from the information given
+
+Which theorem/property is the most critical for solving the original problem?
+Choices:
+(A) T03: Supplementary / Linear Pair Angles
+(B) T11: Parallel Lines Angle Properties
+(C) T15: Triangle Angle Sum
+(D) T17: Angle Bisector Property
+
+Answer with the option letter only (A, B, C, or D).",C,C,C,True,,,,,,False

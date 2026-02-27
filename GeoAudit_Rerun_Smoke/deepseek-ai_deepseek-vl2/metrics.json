@@ -1,0 +1,32 @@
+{
+  "overall": {
+    "n": 1,
+    "acc_group_a": 1.0,
+    "acc_group_b": 1.0,
+    "acc_group_c": 1.0,
+    "gacc": 1.0,
+    "lcg": 0.0,
+    "fpdr": 0.0,
+    "theorem_recognition_acc": 1.0
+  },
+  "single_step": {
+    "n": 1,
+    "acc_group_a": 1.0,
+    "acc_group_b": 1.0,
+    "acc_group_c": 1.0,
+    "gacc": 1.0,
+    "lcg": 0.0,
+    "fpdr": 0.0,
+    "theorem_recognition_acc": 1.0
+  },
+  "multi_step": {
+    "n": 0,
+    "acc_group_a": 0.0,
+    "acc_group_b": 0.0,
+    "acc_group_c": 0.0,
+    "gacc": 0.0,
+    "lcg": 0.0,
+    "fpdr": 0.0
+  },
+  "model": "deepseek-ai/deepseek-vl2"
+}
